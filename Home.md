@@ -3,13 +3,13 @@ This is the wiki for the LED cube practicum project for ECE411 in Fall 2016.
 # Index
 
 ## Process
-- [Project Requirements]
-- [Prototyping Development Plan]
+- [[Project Requirements]]
+- [[Prototyping Development Plan]]
 
 
 ## Hardware Components
-- [ATMEGA328]
-- [MSGEQ7]
-- [TLC5940]
+- [[ATMEGA328]]
+- [[MSGEQ7]]
+- [[TLC5940]]
 
 ##Firmware 
