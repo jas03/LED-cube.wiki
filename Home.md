@@ -1,1 +1,1 @@
-Welcome to the LED-cube wiki!
+This is the wiki for the LED cube practicum project for ECE411 in Fall 2016.
