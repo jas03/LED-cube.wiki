@@ -1,0 +1,1 @@
+Information about the MSGEQ7 frequency analyzer.
