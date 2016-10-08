@@ -1,1 +1,1 @@
-Info about the ATMEGA 328
+[Candidate: ATMEGA328P-AU (Mouser)](http://www.mouser.com/ProductDetail/Atmel/ATMEGA328P-AU/?qs=K8BHR703ZXiCmmgp6%2FGNmQ%3D%3D)
