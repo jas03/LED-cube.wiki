@@ -10,7 +10,7 @@
 | DIO0 (RX)   | PD0        | Programming header RX**|
 | DIO1 (TX)   | PD1        | Programming header TX**|
 | DIO2        | PD2        | TLC_XLAT              |
-| DIO3 (PWM)  | PD3        | TLC _GSCLK**          |
+| DIO3 (PWM)  | PD3 (OC2B) | TLC _GSCLK**          |
 | DIO4        | PD4        | TLC_VPRG              |
 | crystal 1   | PB6        |                       |
 | crystal 2   | PB7        |                       |
