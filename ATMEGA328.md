@@ -2,11 +2,13 @@
 
 # Connection List
 
+** Non flexible connections
+
 | Arduino     | ATMEGA     | Connection            |
 |-------------|------------|-----------------------|
 | reset       | PC6        |                       |
-| DIO0 (RX)   | PD0        | Programming header RX |
-| DIO1 (TX)   | PD1        | Programming header TX |
+| DIO0 (RX)   | PD0        | Programming header RX**|
+| DIO1 (TX)   | PD1        | Programming header TX**|
 | DIO2        | PD2        |                       |
 | DIO3 (PWM)  | PD3        |                       |
 | DIO4        | PD4        |                       |
@@ -23,8 +25,8 @@
 | AIN1        | PC1        |                       |
 | AIN0        | PC0        | MSG_Output            |
 | AREF        | AREF       |                       |
-| DIO13       | PB5 (SCK)  | TLC_SCLK              |
+| DIO13       | PB5 (SCK)  | TLC_SCLK**            |
 | DIO12       | PB4        |                       |
-| DIO11 (PWM) | PB3 (MOSI) | TLC_SIN               |
+| DIO11 (PWM) | PB3 (MOSI) | TLC_SIN**             |
 | DIO10       | PB2        |                       |
 | DIO9        | PB1        |                       |
