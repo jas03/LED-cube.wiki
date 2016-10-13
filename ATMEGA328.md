@@ -29,4 +29,4 @@
 | DIO12       | PB4        |                       |
 | DIO11 (PWM) | PB3 (MOSI) | TLC_SIN**             |
 | DIO10       | PB2        |                       |
-| DIO9        | PB1        |                       |
+| DIO9        | PB1        | MSG_RST               |
