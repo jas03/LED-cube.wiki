@@ -9,9 +9,9 @@
 | reset       | PC6        |                       |
 | DIO0 (RX)   | PD0        | Programming header RX**|
 | DIO1 (TX)   | PD1        | Programming header TX**|
-| DIO2        | PD2        |                       |
-| DIO3 (PWM)  | PD3        |                       |
-| DIO4        | PD4        |                       |
+| DIO2        | PD2        | TLC_XLAT              |
+| DIO3 (PWM)  | PD3        | TLC _GSCLK**          |
+| DIO4        | PD4        | TLC_VPRG              |
 | crystal 1   | PB6        |                       |
 | crystal 2   | PB7        |                       |
 | DIO 5 (PWM) | PD5        |                       |
