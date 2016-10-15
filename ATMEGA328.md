@@ -12,8 +12,8 @@
 | DIO2        | PD2        | TLC_XLAT              |
 | DIO3 (PWM)  | PD3 (OC2B) | TLC _GSCLK**          |
 | DIO4        | PD4        | TLC_VPRG              |
-| crystal 1   | PB6        |                       |
-| crystal 2   | PB7        |                       |
+| crystal 1   | PB6        | OSC, GND via 22pF Cap |
+| crystal 2   | PB7        | OSC, GND via 22pF Cap |
 | DIO 5 (PWM) | PD5        |                       |
 | DIO6 (PWM)  | PD6        |                       |
 | DIO7        | PD7        |                       |
