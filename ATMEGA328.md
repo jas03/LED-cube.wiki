@@ -6,7 +6,7 @@
 
 | Arduino     | ATMEGA     | Connection            |
 |-------------|------------|-----------------------|
-| reset       | PC6        |                       |
+| reset       | PC6        | SPI [pull up??]       |
 | DIO0 (RX)   | PD0        | Programming header RX**|
 | DIO1 (TX)   | PD1        | Programming header TX**|
 | DIO2        | PD2        | TLC_XLAT              |
@@ -25,8 +25,8 @@
 | AIN1        | PC1        |                       |
 | AIN0        | PC0        | MSG_Output            |
 | AREF        | AREF       |                       |
-| DIO13       | PB5 (SCK)  | TLC_SCLK**            |
-| DIO12       | PB4        |                       |
-| DIO11 (PWM) | PB3 (MOSI) | TLC_SIN**             |
+| DIO13       | PB5 (SCK)  | TLC_SCLK**, SPI       |
+| DIO12       | PB4 (MISO) | SPI                   |
+| DIO11 (PWM) | PB3 (MOSI) | TLC_SIN**, SPI        |
 | DIO10       | PB2        | MSG_STROBE            |
 | DIO9        | PB1        | MSG_RST               |
