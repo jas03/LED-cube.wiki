@@ -14,7 +14,7 @@
 | DIO4        | PD4        | TLC_VPRG              |
 | crystal 1   | PB6        | OSC, GND via 22pF Cap |
 | crystal 2   | PB7        | OSC, GND via 22pF Cap |
-| DIO 5 (PWM) | PD5        |                       |
+| DIO 5 (PWM) | PD5        | TLC_BLANK             |
 | DIO6 (PWM)  | PD6        |                       |
 | DIO7        | PD7        |                       |
 | DIO8        | PB0        |                       |
