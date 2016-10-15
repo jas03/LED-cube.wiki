@@ -28,5 +28,5 @@
 | DIO13       | PB5 (SCK)  | TLC_SCLK**            |
 | DIO12       | PB4        |                       |
 | DIO11 (PWM) | PB3 (MOSI) | TLC_SIN**             |
-| DIO10       | PB2        |                       |
+| DIO10       | PB2        | MSG_STROBE            |
 | DIO9        | PB1        | MSG_RST               |
