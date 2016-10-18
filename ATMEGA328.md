@@ -15,9 +15,9 @@
 | crystal 1   | PB6        | OSC, GND via 22pF Cap |
 | crystal 2   | PB7        | OSC, GND via 22pF Cap |
 | DIO 5 (PWM) | PD5        | TLC_BLANK             |
-| DIO6 (PWM)  | PD6        |                       |
-| DIO7        | PD7        |                       |
-| DIO8        | PB0        |                       |
+| DIO6 (PWM)  | PD6        | LAYER1_OFF            |
+| DIO7        | PD7        | LAYER2_OFF            |
+| DIO8        | PB0        | LAYER3_OFF            |
 | AIN5        | PC5        |                       |
 | AIN4        | PC4        |                       |
 | AIN3        | PC3        |                       |
