@@ -9,3 +9,7 @@ Each layer will be powered using an nMOS transistor. A part for this must be des
 # RLC Components
 
 When possible, 0805 SMD RLC components will be used on the PCB.
+
+# Extras
+
+A power switch, a potentiometer to adjust the brightness, possibly a switch to toggle between different animations
