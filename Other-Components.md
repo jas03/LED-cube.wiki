@@ -4,7 +4,7 @@ The current power supply will be a standard 5V wall plug supply. The supply jack
 
 # Transistors
 
-Eachvertical will be multiplexed using an nMOS transistor. A part for this must be designated.
+Each layer will be powered using an nMOS transistor. A part for this must be designated.
 
 # RLC Components
 
