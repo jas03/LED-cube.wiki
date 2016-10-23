@@ -6,7 +6,7 @@
 
     a) The Tlc5940 library is found here: https://code.google.com/archive/p/tlc5940arduino/downloads
 
-    b) After adding the library, you must change the number of TLC's in your circuit in the config.tlc file
+    b) After adding the library, you must change the number of TLC's in your circuit in the tlc_config.h file
 
 4) Integrate the MSGEQ7, and include audio frequency response into the basic animation.
 
