@@ -15,3 +15,5 @@ This is the wiki for the LED cube practicum project for ECE411 in Fall 2016.
 - [[Other Components]]
 
 ##Firmware 
+
+- [[Code]]
